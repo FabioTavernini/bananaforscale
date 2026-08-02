@@ -4,7 +4,7 @@ build-backend = "setuptools.backends.legacy:build"
 
 [project]
 name = "BananaForScale"
-version = "0.1.0"
+version = "1.1.0"
 description = "Adds a banana for scale to FreeCAD"
 readme = "README.md"
 license = {file = "LICENSE-Code"}

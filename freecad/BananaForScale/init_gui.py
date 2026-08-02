@@ -3,8 +3,7 @@ from typing import ClassVar
 
 import FreeCAD as App
 
-from . import banana_command  # noqa: F401 — registers Banana_AddForScale
-from . import can_command  # noqa: F401 — registers Banana_AddCanForScale
+from . import scale_commands  # noqa: F401 — registers Banana_Add*ForScale commands and the Banana_AddScaleGroup dropdown
 
 
 class WorkbenchManipulator:
@@ -18,8 +17,7 @@ class WorkbenchManipulator:
 
     def modifyToolBars(self):
         return [
-            {"append": "Banana_AddForScale", "toolBar": "View"},
-            {"append": "Banana_AddCanForScale", "toolBar": "View"},
+            {"append": "Banana_AddScaleGroup", "toolBar": "View"},
         ]
 
     @classmethod
