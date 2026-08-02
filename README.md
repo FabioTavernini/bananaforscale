@@ -11,9 +11,10 @@ Install via the FreeCAD Addon Manager, then **restart FreeCAD**. The toolbar but
 
 ## Usage
 
-Click either:
+Use the **Add Object for Scale** dropdown toolbar button to pick a reference object:
 
 - **Add Banana for Scale** — inserts a banana (~180 mm long)
 - **Add Can for Scale** — inserts a classic soda can (440 ml)
+- **Add Benchy for Scale** — inserts a 3DBenchy
 
 The object will be inserted and the transform tool will open immediately so you can position it in your scene.
