@@ -45,7 +45,7 @@ MODELS = (
         menu_text="Add Benchy for Scale",
         tooltip="Adds a benchy for scale to the document",
         model_file="3DBenchy.stl",
-        icon_file="banana.svg",  # TODO: replace with a dedicated benchy icon
+        icon_file="3DBenchy.svg",
         object_name="Benchy_for_scale",
         shape_color=(1.0, 0.82, 0.05),
     ),
